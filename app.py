@@ -194,10 +194,16 @@ st.markdown("""
         margin-bottom: 12px;
     }
 
-    /* ── Hide default Streamlit header/footer/sidebar toggle ── */
+    /* ── Hide default Streamlit header/footer/sidebar toggle/deploy ── */
     #MainMenu { visibility: hidden; }
     footer { visibility: hidden; }
     [data-testid="collapsedControl"] { display: none; }
+    [data-testid="stDeployButton"] { display: none !important; }
+    .stDeployButton { display: none !important; }
+    button[data-testid="stDeployButton"] { display: none !important; }
+    [title="Deploy this app"] { display: none !important; }
+    header [data-testid="stToolbar"] { display: none !important; }
+    header { visibility: hidden !important; }
 </style>
 """, unsafe_allow_html=True)
 
